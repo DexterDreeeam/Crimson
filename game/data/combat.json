@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "schema_version": 1,
+    "owner_agent": "balance-designer",
+    "schema_owner_agent": "systems-engineer",
+    "notes": "Global combat constants for the 1v1 side-view arena."
+  },
+
+  "arena": {
+    "width_px": 800,
+    "ground_y_px": 380,
+    "wall_padding_px": 40,
+    "spawn_distance_px": 280
+  },
+
+  "physics": {
+    "gravity_px_s2": 0,
+    "friction": 8.0,
+    "knockback_decay": 6.0,
+    "hitstun_blocks_input": true
+  },
+
+  "damage_formula": {
+    "expression": "max(1, attacker.atk * ability.damage_mult - defender.def)",
+    "notes": "Floor at 1 so even a heavily-armored opponent still loses HP on every connecting hit."
+  },
+
+  "round": {
+    "max_duration_s": 90,
+    "intro_freeze_s": 1.0,
+    "outro_freeze_s": 2.0
+  },
+
+  "win_conditions": [
+    { "kind": "first_to_zero_hp" },
+    { "kind": "higher_hp_pct_on_timeout" }
+  ]
+}

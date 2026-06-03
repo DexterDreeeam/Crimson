@@ -1,0 +1,15 @@
+{
+  "_meta": {
+    "schema_version": 1,
+    "owner_agent": "balance-designer (sheet paths/fps) + character-animator (frame counts)",
+    "schema_owner_agent": "systems-engineer",
+    "notes": "See game/assets/characters/vermillion/animations.json for schema. Update frame counts + fps as real sheets land."
+  },
+
+  "idle":  { "sheet": "res://assets/characters/iron_shade/idle/sheet.png",  "frames": 1, "fps": 3,  "loop": true },
+  "walk":  { "sheet": "res://assets/characters/iron_shade/walk/sheet.png",  "frames": 1, "fps": 8,  "loop": true },
+  "punch": { "sheet": "res://assets/characters/iron_shade/punch/sheet.png", "frames": 1, "fps": 12, "loop": false },
+  "heal":  { "sheet": "res://assets/characters/iron_shade/heal/sheet.png",  "frames": 1, "fps": 10, "loop": true },
+  "hurt":  { "sheet": "res://assets/characters/iron_shade/hurt/sheet.png",  "frames": 1, "fps": 18, "loop": false },
+  "death": { "sheet": "res://assets/characters/iron_shade/death/sheet.png", "frames": 1, "fps": 10, "loop": false }
+}

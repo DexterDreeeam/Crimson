@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "schema_version": 1,
+    "owner_agent": "balance-designer",
+    "schema_owner_agent": "systems-engineer",
+    "notes": "Touch input layout for the 1v1 PK demo. Left half of the screen = analog joystick; right half = gesture pad."
+  },
+
+  "input_zones": {
+    "joystick": {
+      "screen_half": "left",
+      "deadzone_px": 18,
+      "max_radius_px": 110,
+      "follow_finger": true,
+      "snap_to_axis": false
+    },
+    "gestures": {
+      "screen_half": "right",
+      "tap_cancels_channel": true
+    }
+  },
+
+  "gesture_recognizer": {
+    "min_distance_px": 80,
+    "max_duration_s": 0.30,
+    "axis_lock_ratio": 1.5,
+    "diagonal_handling": "dominant_axis_wins",
+    "min_velocity_px_s": 300
+  },
+
+  "mappings": {
+    "swipe_up":    "heal",
+    "swipe_left":  "punch_left",
+    "swipe_right": "punch_right",
+    "swipe_down":  null
+  }
+}

@@ -1,0 +1,24 @@
+# Crimson project artefacts and caches that must never be committed.
+# Owner: engineering-programmer
+
+# Godot import cache and per-project state
+game/.godot/
+
+# Logs and throwaway scripts (per .copilot/instructions.md §3)
+.temp/
+!.temp/README.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Build outputs
+build/
+dist/
+*.exe
+*.zip
+!game/icon.svg

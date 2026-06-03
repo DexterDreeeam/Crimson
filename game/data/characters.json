@@ -1,0 +1,57 @@
+{
+  "_meta": {
+    "schema_version": 1,
+    "owner_agent": "balance-designer",
+    "schema_owner_agent": "systems-engineer",
+    "notes": "Initial baseline for the 1v1 PK demo. Values target a 25-45s round at average play. Adjust after first playtest pass."
+  },
+
+  "vermillion": {
+    "display_name": "Vermillion",
+    "role": "player",
+    "design_doc": "docs/design/characters/vermillion.md",
+    "stats": {
+      "hp": 100,
+      "atk": 12,
+      "def": 8,
+      "move_speed_px_s": 220,
+      "stamina_max": 100,
+      "stamina_regen_per_s": 25,
+      "mana_max": 60,
+      "mana_regen_per_s": 4
+    },
+    "ability_overrides": {
+      "heal": { "amount": 25, "cooldown_s": 6.0, "mana_cost": 40 }
+    }
+  },
+
+  "iron_shade": {
+    "display_name": "Iron Shade",
+    "role": "npc_enemy",
+    "design_doc": "docs/design/characters/iron_shade.md",
+    "stats": {
+      "hp": 130,
+      "atk": 18,
+      "def": 14,
+      "move_speed_px_s": 160,
+      "stamina_max": 120,
+      "stamina_regen_per_s": 20,
+      "mana_max": 40,
+      "mana_regen_per_s": 2
+    },
+    "ability_overrides": {
+      "punch_left":  { "range_px": 70, "cooldown_s": 0.55, "stamina_cost": 8, "damage_mult": 1.1, "knockback_px": 18 },
+      "punch_right": { "range_px": 70, "cooldown_s": 0.55, "stamina_cost": 8, "damage_mult": 1.1, "knockback_px": 18 },
+      "heal":        { "amount": 15, "cooldown_s": 10.0, "mana_cost": 30 }
+    },
+    "ai": {
+      "kind": "aggressive_brawler",
+      "approach_speed_factor": 1.0,
+      "engage_range_px": 70,
+      "retreat_on_low_stamina_pct": 0.20,
+      "heal_hp_threshold_pct": 0.35,
+      "punch_choice": "alternate",
+      "reaction_time_s": 0.25
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "_meta": {
+    "schema_version": 1,
+    "owner_agent": "balance-designer",
+    "schema_owner_agent": "systems-engineer",
+    "notes": "Base ability templates. Per-character tuning lives in characters.json under ability_overrides — the engine merges those on top of these defaults at spawn time."
+  },
+
+  "punch_left": {
+    "kind": "melee",
+    "facing": "left",
+    "range_px": 60,
+    "damage_mult": 1.0,
+    "hitstun_s": 0.18,
+    "knockback_px": 12,
+    "cooldown_s": 0.40,
+    "stamina_cost": 5,
+    "mana_cost": 0,
+    "animation_id": "punch_left",
+    "hit_active_frames": [3, 4, 5]
+  },
+
+  "punch_right": {
+    "kind": "melee",
+    "facing": "right",
+    "range_px": 60,
+    "damage_mult": 1.0,
+    "hitstun_s": 0.18,
+    "knockback_px": 12,
+    "cooldown_s": 0.40,
+    "stamina_cost": 5,
+    "mana_cost": 0,
+    "animation_id": "punch_right",
+    "hit_active_frames": [3, 4, 5]
+  },
+
+  "heal": {
+    "kind": "self_heal",
+    "amount": 25,
+    "channel_s": 0.60,
+    "interruptible": true,
+    "cooldown_s": 6.0,
+    "stamina_cost": 0,
+    "mana_cost": 40,
+    "animation_id": "heal"
+  }
+}

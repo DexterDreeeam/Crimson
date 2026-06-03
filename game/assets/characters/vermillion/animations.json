@@ -1,0 +1,15 @@
+{
+  "_meta": {
+    "schema_version": 1,
+    "owner_agent": "balance-designer (sheet paths/fps) + character-animator (frame counts)",
+    "schema_owner_agent": "systems-engineer",
+    "notes": "Animation config consumed by Character._try_upgrade_to_animated_sprite. When a sheet exists at the listed path, the engine builds an AnimatedSprite2D + SpriteFrames. Multi-frame sheets pack frames horizontally; frame_w = sheet.width / frames. Missing entries (or single-frame sheets) still work via the puppet-animation overlay."
+  },
+
+  "idle":  { "sheet": "res://assets/characters/vermillion/idle/sheet.png",  "frames": 1, "fps": 4,  "loop": true },
+  "walk":  { "sheet": "res://assets/characters/vermillion/walk/sheet.png",  "frames": 1, "fps": 10, "loop": true },
+  "punch": { "sheet": "res://assets/characters/vermillion/punch/sheet.png", "frames": 1, "fps": 15, "loop": false },
+  "heal":  { "sheet": "res://assets/characters/vermillion/heal/sheet.png",  "frames": 1, "fps": 12, "loop": true },
+  "hurt":  { "sheet": "res://assets/characters/vermillion/hurt/sheet.png",  "frames": 1, "fps": 20, "loop": false },
+  "death": { "sheet": "res://assets/characters/vermillion/death/sheet.png", "frames": 1, "fps": 12, "loop": false }
+}
